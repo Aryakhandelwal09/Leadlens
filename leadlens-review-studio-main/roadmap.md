@@ -1,0 +1,13 @@
+# Roadmap
+- [x] Review buttons and draft box save via server functions; state from database; 5s refresh
+- [x] Status badge, optimistic update with revert + toast, disabled buttons while saving, action filter
+- [x] Live Dashboard counters
+- [x] Drafts created counter, Run button with webhook, Last run line, 5s Dashboard refresh
+- [x] Inspect leads schema, constraints, duplicate domains, and regenerate rows
+- [x] Add only the permitted missing columns and constraints; normalize regenerate actions
+- [x] Make Review drafts read-only and restrict updates to approve/reject for PASS-qualified leads
+- [x] Remove Regenerate and Run workflows; retain live Dashboard counters
+- [x] Verify the app, run the security scan, and report the final leads schema
+- [x] Remove contact details from Review and the lead read function; show exact email-status badges
+- [x] Add empty-lead states and zero Dashboard counters without seeding data
+- [x] Run tests and verify the automatic build
